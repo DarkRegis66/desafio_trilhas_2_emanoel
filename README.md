@@ -106,5 +106,5 @@ A questão 4 vai ser respondida com o arquivo Jupyter que vai ser disponibilizad
 7. Conclusões, O que os dados mostraram?
    Os dados mostram uma série de associações e não de causalidades. As principais associações encontradas foram: o turno de estudo influencia pouco a nota dos alunos, os bairros mais desenvolvidos como vinhais e turu possuem as maiores medias, os alunos que fizeram simulados possuem maiores medias, os alunos com mais horas de estudo possuem maiores medias.
 
-   8. Reflexão, O que ficou mais fácil em Python do que em uma planilha?
+8. Reflexão, O que ficou mais fácil em Python do que em uma planilha?
       Principalmemte o tratamento, organização e visualização dos dados. O python é muito útil para o tratamento de diversos dados, permitindo a sua manipulação e obtenção de diversas correlações, permitindo aprendizado a partir deles.
